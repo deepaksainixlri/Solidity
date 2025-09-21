@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Bank Logo - Integration Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="matrix-bank-logo.css">
+    <style>
+        body {
+            background: #0d1117;
+            font-family: 'Source Code Pro', monospace;
+            color: #e6edf3;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1, h2, h3 {
+            color: #00ff41;
+            text-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+        }
+
+        .header-example {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .nav-example {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background: #0d1117;
+            border-radius: 6px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: #e6edf3;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #00ff41;
+        }
+
+        .code-example {
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 20px 0;
+            font-size: 14px;
+            overflow-x: auto;
+        }
+
+        .recommendation {
+            background: rgba(0, 255, 65, 0.1);
+            border-left: 4px solid #00ff41;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .logo-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .logo-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .logo-preview {
+            background: #0d1117;
+            padding: 30px;
+            border-radius: 6px;
+            margin: 15px 0;
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .usage-badge {
+            display: inline-block;
+            background: rgba(0, 255, 65, 0.2);
+            color: #00ff41;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Matrix Bank Logo - Integration Guide</h1>
+
+        <div class="recommendation">
+            <strong>🎯 Quick Start:</strong> For immediate implementation, I recommend using <strong>Variation 3 (Compact Header)</strong> as it provides the best balance of professional appearance, readability, and Matrix theme integration.
+        </div>
+
+        <h2>1. Logo Variations Overview</h2>
+        <div class="logo-showcase">
+            <div class="logo-card">
+                <h3>Full Name Logo</h3>
+                <div class="usage-badge">Primary Branding</div>
+                <div class="logo-preview">
+                    <a href="#" class="matrix-bank-logo">
+                        <span class="matrix-text">MATRIX</span>
+                        <span class="bank-text">BANK</span>
+                    </a>
+                </div>
+                <p><strong>Best for:</strong> Hero sections, main headers, marketing</p>
+                <p><strong>Features:</strong> Scanning animation, gradient border, prominent</p>
+            </div>
+
+            <div class="logo-card">
+                <h3>Monogram</h3>
+                <div class="usage-badge">Compact Spaces</div>
+                <div class="logo-preview">
+                    <a href="#" class="matrix-bank-monogram">
+                        <span class="monogram-text">MB</span>
+                    </a>
+                </div>
+                <p><strong>Best for:</strong> Favicons, mobile headers, tight spaces</p>
+                <p><strong>Features:</strong> Circuit pattern, status indicator, geometric</p>
+            </div>
+
+            <div class="logo-card">
+                <h3>Header Version</h3>
+                <div class="usage-badge">Recommended</div>
+                <div class="logo-preview">
+                    <a href="#" class="matrix-bank-header">
+                        MATRIX BANK
+                    </a>
+                </div>
+                <p><strong>Best for:</strong> Navigation bars, dashboard headers</p>
+                <p><strong>Features:</strong> Clean, readable, subtle animations</p>
+            </div>
+
+            <div class="logo-card">
+                <h3>Geometric</h3>
+                <div class="usage-badge">Distinctive</div>
+                <div class="logo-preview">
+                    <a href="#" class="matrix-bank-geometric">
+                        <div class="geometric-icon"></div>
+                        <div class="geometric-text">
+                            <span class="matrix-word">MATRIX</span>BANK
+                        </div>
+                    </a>
+                </div>
+                <p><strong>Best for:</strong> Landing pages, unique branding</p>
+                <p><strong>Features:</strong> Icon + text, professional, eye-catching</p>
+            </div>
+        </div>
+
+        <h2>2. Implementation Examples</h2>
+
+        <h3>Current vs. New Header Implementation</h3>
+        <div class="header-example">
+            <h4 style="color: #ff6b6b;">❌ Current Implementation (Replace This)</h4>
+            <div class="nav-example">
+                <div style="font-size: 24px;">🏦 Matrix Bank</div>
+                <div class="nav-links">
+                    <a href="#">Dashboard</a>
+                    <a href="#">Accounts</a>
+                    <a href="#">Transfer</a>
+                    <a href="#">Settings</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-example">
+            <h4 style="color: #00ff41;">✅ New Implementation (Choose One)</h4>
+            <div class="nav-example">
+                <a href="#" class="matrix-bank-header">MATRIX BANK</a>
+                <div class="nav-links">
+                    <a href="#">Dashboard</a>
+                    <a href="#">Accounts</a>
+                    <a href="#">Transfer</a>
+                    <a href="#">Settings</a>
+                </div>
+            </div>
+        </div>
+
+        <h3>Step-by-Step Integration</h3>
+
+        <h4>Step 1: Include the CSS</h4>
+        <div class="code-example">
+&lt;!-- Add to your HTML head section --&gt;
+&lt;link rel="stylesheet" href="matrix-bank-logo.css"&gt;
+
+&lt;!-- Or include inline in your existing CSS file --&gt;
+        </div>
+
+        <h4>Step 2: Update Your Header HTML</h4>
+        <div class="code-example">
+&lt;!-- BEFORE: Simple emoji version --&gt;
+&lt;div class="logo"&gt;🏦 Matrix Bank&lt;/div&gt;
+
+&lt;!-- AFTER: Professional logo (choose one) --&gt;
+
+&lt;!-- Option A: Compact Header (Recommended) --&gt;
+&lt;a href="/" class="matrix-bank-header"&gt;MATRIX BANK&lt;/a&gt;
+
+&lt;!-- Option B: Full Logo --&gt;
+&lt;a href="/" class="matrix-bank-logo"&gt;
+    &lt;span class="matrix-text"&gt;MATRIX&lt;/span&gt;
+    &lt;span class="bank-text"&gt;BANK&lt;/span&gt;
+&lt;/a&gt;
+
+&lt;!-- Option C: Monogram (for very compact headers) --&gt;
+&lt;a href="/" class="matrix-bank-monogram"&gt;
+    &lt;span class="monogram-text"&gt;MB&lt;/span&gt;
+&lt;/a&gt;
+        </div>
+
+        <h4>Step 3: Responsive Considerations</h4>
+        <div class="code-example">
+/* The CSS already includes responsive breakpoints, but you can customize: */
+
+@media (max-width: 768px) {
+    /* Tablets: Logos scale down automatically */
+}
+
+@media (max-width: 480px) {
+    /* Mobile: Consider switching to monogram */
+    .matrix-bank-logo { display: none; }
+    .matrix-bank-monogram { display: inline-flex; }
+}
+        </div>
+
+        <h2>3. Customization Options</h2>
+
+        <h3>Color Themes</h3>
+        <div class="code-example">
+/* Default Matrix Green */
+:root {
+    --matrix-primary: #00ff41;
+    --matrix-secondary: #00cc33;
+}
+
+/* Alternative Blue Theme */
+.matrix-bank-logo.theme-blue {
+    --matrix-primary: #00d4ff;
+    --matrix-secondary: #0099cc;
+}
+
+/* Alternative Purple Theme */
+.matrix-bank-logo.theme-purple {
+    --matrix-primary: #9d00ff;
+    --matrix-secondary: #7700cc;
+}
+
+/* Usage */
+&lt;a href="/" class="matrix-bank-header theme-blue"&gt;MATRIX BANK&lt;/a&gt;
+        </div>
+
+        <h3>Animation Control</h3>
+        <div class="code-example">
+/* Disable all animations */
+.matrix-bank-logo,
+.matrix-bank-monogram,
+.matrix-bank-header {
+    animation: none !important;
+}
+
+.matrix-bank-logo::before,
+.matrix-bank-monogram::before,
+.matrix-bank-header::before {
+    animation: none !important;
+}
+
+/* Or use the built-in accessibility feature */
+/* Animations automatically disable for users with prefers-reduced-motion */
+        </div>
+
+        <h2>4. Performance & Accessibility</h2>
+
+        <div class="recommendation">
+            <strong>✅ Built-in Features:</strong>
+            <ul>
+                <li><strong>Responsive Design:</strong> Automatically adapts to all screen sizes</li>
+                <li><strong>Accessibility:</strong> Respects prefers-reduced-motion settings</li>
+                <li><strong>Performance:</strong> CSS-only animations, no JavaScript required</li>
+                <li><strong>SEO Friendly:</strong> Semantic HTML structure with proper link tags</li>
+                <li><strong>High Contrast:</strong> Supports high contrast mode for visually impaired users</li>
+            </ul>
+        </div>
+
+        <h2>5. Recommended Implementation</h2>
+
+        <div class="header-example">
+            <h4 style="color: #00ff41;">🎯 Final Recommended Header</h4>
+            <div class="nav-example">
+                <a href="#" class="matrix-bank-header">MATRIX BANK</a>
+                <div class="nav-links">
+                    <a href="#">Dashboard</a>
+                    <a href="#">Accounts</a>
+                    <a href="#">Transfer</a>
+                    <a href="#">Settings</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-example">
+&lt;!-- Complete header implementation --&gt;
+&lt;header class="header"&gt;
+    &lt;nav class="nav-container"&gt;
+        &lt;a href="/" class="matrix-bank-header"&gt;MATRIX BANK&lt;/a&gt;
+
+        &lt;div class="nav-links"&gt;
+            &lt;a href="/dashboard"&gt;Dashboard&lt;/a&gt;
+            &lt;a href="/accounts"&gt;Accounts&lt;/a&gt;
+            &lt;a href="/transfer"&gt;Transfer&lt;/a&gt;
+            &lt;a href="/settings"&gt;Settings&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+        </div>
+
+        <div class="recommendation">
+            <strong>🚀 Next Steps:</strong>
+            <ol>
+                <li>Copy the CSS from <code>matrix-bank-logo.css</code> to your project</li>
+                <li>Replace your current emoji logo with the header version</li>
+                <li>Test on different screen sizes</li>
+                <li>Consider adding the monogram as a favicon</li>
+                <li>Optional: Implement other variations for specific use cases</li>
+            </ol>
+        </div>
+
+        <h2>6. File Structure</h2>
+        <div class="code-example">
+your-project/
+├── matrix-bank-logo.css          # Main logo styles
+├── matrix-bank-logo.html         # Demo page with all variations
+└── logo-integration-guide.html   # This guide
+        </div>
+
+        <p style="text-align: center; margin-top: 40px; color: #00ff41;">
+            🔹 Matrix Bank Logo System - Professional Cyber Banking Brand 🔹
+        </p>
+    </div>
+</body>
+</html>

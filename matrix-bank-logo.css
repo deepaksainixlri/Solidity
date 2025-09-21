@@ -1,0 +1,385 @@
+/*
+ * Matrix Bank Logo Styles
+ * Professional cyber-themed banking logo collection
+ * Compatible with existing Matrix theme (#00ff41, #0d1117, #161b22)
+ */
+
+/* ============ LOGO VARIATION 1: FULL NAME WITH MATRIX EFFECTS ============ */
+.matrix-bank-logo {
+    display: inline-flex;
+    align-items: center;
+    font-family: 'Source Code Pro', monospace;
+    font-weight: 700;
+    font-size: 28px;
+    color: #00ff41;
+    text-decoration: none;
+    position: relative;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    background: linear-gradient(#161b22, #161b22) padding-box,
+                linear-gradient(45deg, #00ff41, #00cc33, #00ff41) border-box;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.matrix-bank-logo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 255, 65, 0.2), transparent);
+    animation: matrix-scan 3s infinite;
+}
+
+.matrix-bank-logo:hover {
+    text-shadow: 0 0 20px #00ff41, 0 0 40px #00ff41;
+    box-shadow: 0 0 30px rgba(0, 255, 65, 0.3);
+}
+
+.matrix-text {
+    color: #00ff41;
+    margin-right: 8px;
+}
+
+.bank-text {
+    color: #ffffff;
+    position: relative;
+}
+
+.bank-text::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #00ff41;
+    animation: matrix-pulse-line 2s infinite;
+}
+
+/* ============ LOGO VARIATION 2: MONOGRAM WITH CIRCUIT PATTERN ============ */
+.matrix-bank-monogram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    font-family: 'Source Code Pro', monospace;
+    font-weight: 700;
+    font-size: 32px;
+    color: #00ff41;
+    background: #161b22;
+    border: 3px solid #00ff41;
+    border-radius: 12px;
+    position: relative;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.matrix-bank-monogram::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #00ff41, #00cc33, #008f2a, #00ff41);
+    border-radius: 12px;
+    z-index: -1;
+    animation: matrix-border-glow 2s infinite;
+}
+
+.matrix-bank-monogram::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 8px;
+    height: 8px;
+    background: #00ff41;
+    border-radius: 50%;
+    animation: matrix-blink 1.5s infinite;
+}
+
+.monogram-text {
+    position: relative;
+    z-index: 2;
+}
+
+.matrix-bank-monogram:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px rgba(0, 255, 65, 0.4);
+}
+
+/* ============ LOGO VARIATION 3: COMPACT HEADER VERSION ============ */
+.matrix-bank-header {
+    display: inline-flex;
+    align-items: center;
+    font-family: 'Source Code Pro', monospace;
+    font-weight: 600;
+    font-size: 20px;
+    color: #00ff41;
+    text-decoration: none;
+    position: relative;
+    padding: 8px 16px;
+    background: rgba(0, 255, 65, 0.05);
+    border: 1px solid rgba(0, 255, 65, 0.3);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.matrix-bank-header::before {
+    content: '◉';
+    margin-right: 10px;
+    color: #00ff41;
+    animation: matrix-pulse 2s infinite;
+}
+
+.matrix-bank-header:hover {
+    background: rgba(0, 255, 65, 0.1);
+    border-color: #00ff41;
+    text-shadow: 0 0 15px #00ff41;
+}
+
+/* ============ LOGO VARIATION 4: GEOMETRIC WITH DIGITAL RAIN ============ */
+.matrix-bank-geometric {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    text-decoration: none;
+}
+
+.geometric-icon {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+    position: relative;
+    background: linear-gradient(45deg, #00ff41, #00cc33);
+    clip-path: polygon(0% 25%, 25% 0%, 75% 0%, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0% 75%);
+    animation: matrix-rotate-glow 4s infinite;
+}
+
+.geometric-icon::before {
+    content: 'MB';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Source Code Pro', monospace;
+    font-weight: 700;
+    font-size: 14px;
+    color: #0d1117;
+}
+
+.geometric-text {
+    font-family: 'Source Code Pro', monospace;
+    font-weight: 600;
+    font-size: 24px;
+    color: #ffffff;
+}
+
+.matrix-word {
+    color: #00ff41;
+    margin-right: 8px;
+}
+
+/* ============ LOGO VARIATION 5: MINIMAL CLEAN VERSION ============ */
+.matrix-bank-minimal {
+    display: inline-flex;
+    align-items: center;
+    font-family: 'Source Code Pro', monospace;
+    font-weight: 600;
+    font-size: 22px;
+    color: #ffffff;
+    text-decoration: none;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.matrix-bank-minimal .matrix-word {
+    color: #00ff41;
+    margin-right: 8px;
+    position: relative;
+}
+
+.matrix-bank-minimal .matrix-word::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #00ff41;
+    transition: width 0.3s ease;
+}
+
+.matrix-bank-minimal:hover .matrix-word::after {
+    width: 100%;
+}
+
+.matrix-bank-minimal:hover {
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+/* ============ ANIMATIONS ============ */
+@keyframes matrix-scan {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+@keyframes matrix-pulse-line {
+    0%, 100% { opacity: 1; width: 100%; }
+    50% { opacity: 0.5; width: 80%; }
+}
+
+@keyframes matrix-border-glow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+@keyframes matrix-blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+@keyframes matrix-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.7; transform: scale(1.2); }
+}
+
+@keyframes matrix-rotate-glow {
+    0% { filter: drop-shadow(0 0 10px #00ff41); }
+    50% { filter: drop-shadow(0 0 20px #00ff41) drop-shadow(0 0 30px #00cc33); }
+    100% { filter: drop-shadow(0 0 10px #00ff41); }
+}
+
+/* ============ RESPONSIVE DESIGN ============ */
+@media (max-width: 768px) {
+    .matrix-bank-logo {
+        font-size: 20px;
+        padding: 8px 15px;
+    }
+
+    .matrix-bank-monogram {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+
+    .matrix-bank-header {
+        font-size: 18px;
+        padding: 6px 12px;
+    }
+
+    .geometric-text {
+        font-size: 20px;
+    }
+
+    .geometric-icon {
+        width: 40px;
+        height: 40px;
+        margin-right: 10px;
+    }
+
+    .matrix-bank-minimal {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Hide "BANK" text on very small screens for full logo */
+    .matrix-bank-logo .bank-text {
+        display: none;
+    }
+
+    .matrix-bank-logo::after {
+        content: ' BANK';
+        color: #ffffff;
+        position: relative;
+    }
+
+    /* Smaller monogram for mobile */
+    .matrix-bank-monogram {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    /* More compact header version */
+    .matrix-bank-header {
+        font-size: 16px;
+        padding: 4px 8px;
+    }
+
+    .matrix-bank-header::before {
+        margin-right: 6px;
+    }
+}
+
+/* ============ ACCESSIBILITY & PERFORMANCE ============ */
+/* Disable animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .matrix-bank-logo::before,
+    .bank-text::after,
+    .matrix-bank-monogram::before,
+    .matrix-bank-monogram::after,
+    .matrix-bank-header::before,
+    .geometric-icon,
+    .matrix-word::after {
+        animation: none;
+    }
+
+    .matrix-bank-logo:hover,
+    .matrix-bank-monogram:hover,
+    .matrix-bank-header:hover,
+    .matrix-bank-minimal:hover {
+        transition: none;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .matrix-bank-logo,
+    .matrix-bank-monogram,
+    .matrix-bank-header,
+    .matrix-bank-geometric,
+    .matrix-bank-minimal {
+        border: 2px solid currentColor;
+    }
+
+    .matrix-text,
+    .matrix-word,
+    .matrix-bank-header {
+        color: #ffffff;
+    }
+}
+
+/* Dark theme variables for easy customization */
+:root {
+    --matrix-primary: #00ff41;
+    --matrix-secondary: #00cc33;
+    --matrix-dark: #0d1117;
+    --matrix-darker: #161b22;
+    --matrix-border: #30363d;
+    --matrix-text: #ffffff;
+}
+
+/* Optional: Theme variants */
+.matrix-bank-logo.theme-blue {
+    --matrix-primary: #00d4ff;
+    --matrix-secondary: #0099cc;
+}
+
+.matrix-bank-logo.theme-purple {
+    --matrix-primary: #9d00ff;
+    --matrix-secondary: #7700cc;
+}
+
+.matrix-bank-logo.theme-orange {
+    --matrix-primary: #ff6600;
+    --matrix-secondary: #cc5200;
+}

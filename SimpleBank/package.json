@@ -1,0 +1,13 @@
+{
+    "name": "SimpleBank",
+    "version": "1.0.0",
+    "description": "Decentralized Banking Application on Polygon",
+    "main": "index.html",
+    "scripts": {
+      "dev": "npx serve",
+      "deploy": "vercel --prod"
+    },
+    "keywords": ["blockchain", "polygon", "banking", "defi", "web3"],
+    "author": "Deepak Saini",
+    "license": "MIT"
+  }

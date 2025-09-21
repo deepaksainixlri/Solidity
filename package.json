@@ -1,0 +1,13 @@
+{
+    "name": "polygon-message-board",
+    "version": "1.0.0",
+    "description": "Decentralized message board on Polygon blockchain",
+    "main": "index.html",
+    "scripts": {
+      "dev": "npx serve",
+      "deploy": "vercel --prod"
+    },
+    "keywords": ["blockchain", "polygon", "web3", "dapp"],
+    "author": "Your Name",
+    "license": "MIT"
+  }
